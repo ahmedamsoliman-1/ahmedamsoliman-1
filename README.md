@@ -16,11 +16,11 @@
   <tr>
     <td align="center" width="33%">
       <b style="font-size:26px">9+</b><br>
-      <sub><code>YEARS SHIPPING</code></sub>
+      <sub><code>YEARS</code></sub>
     </td>
     <td align="center" width="33%">
       <b style="font-size:26px">3</b><br>
-      <sub><code>CLOUD PROVIDERS</code></sub>
+      <sub><code>CLOUDS</code></sub>
     </td>
     <td align="center" width="33%">
       <b style="font-size:26px">8</b><br>
