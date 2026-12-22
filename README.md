@@ -132,6 +132,13 @@
 </table>
 
 <br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/credentials-dark.svg">
+    <img src="assets/credentials-light.svg" width="100%" alt="B.Sc. Computer Engineering, Omdurman Ahlia University, 2014 · AWS Certified Solutions Architect, 2023 · AWS Certified Cloud Practitioner, 2022 · Udacity C++ Nanodegree, 2020">
+  </picture>
+</p>
+
 <details>
 <summary><code>&nbsp;+ FULL STACK &nbsp;·&nbsp; EVERYTHING ELSE&nbsp;</code></summary>
 
@@ -166,6 +173,3 @@
 
 <br>
 
-<p align="center">
-  <sub>B.Sc. Computer Engineering · AWS Certified Solutions Architect · AWS Certified Cloud Practitioner · Udacity C++ Nanodegree</sub>
-</p>
