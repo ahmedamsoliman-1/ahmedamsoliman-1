@@ -75,11 +75,11 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmedamsoliman-1/horizon">Horizon</a></b><br>
+      <b><a href="https://github.com/ahmedamsoliman-1/horizon">Horizon</a></b> &nbsp;·&nbsp; <a href="https://horizon-platform-ebon.vercel.app"><sub>live&nbsp;↗</sub></a><br>
       <sub>Key-issuing, metering, routing gateway in front of existing models. `/v1` endpoint, usage console, playground, internal control plane.</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmedamsoliman-1/prism">Prism</a></b><br>
+      <b><a href="https://github.com/ahmedamsoliman-1/prism">Prism</a></b> &nbsp;·&nbsp; <a href="https://prism-five-mu.vercel.app"><sub>live&nbsp;↗</sub></a><br>
       <sub>Interactive exhibits that make hidden math visible — why a float won't add up, what the emoji in your message really is.</sub>
     </td>
   </tr>
@@ -89,17 +89,17 @@
       <sub>Zero-buffering reverse proxy for streaming LLM traffic. Native SSE forwarding, 100 MB payloads, full header passthrough.</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmedamsoliman-1/mission-control">Mission Control</a></b><br>
+      <b><a href="https://github.com/ahmedamsoliman-1/mission-control">Mission Control</a></b> &nbsp;·&nbsp; <a href="https://mission-control-nine-sigma-29.vercel.app"><sub>live&nbsp;↗</sub></a><br>
       <sub>Monitoring hub where every app ships its own telemetry out over HTTPS — traces, errors, uptime, vitals in one place.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://aamsdn.space">aamsdn.space</a></b><br>
+      <b><a href="https://aamsdn.space">aamsdn.space</a></b> &nbsp;·&nbsp; <a href="https://github.com/ahmedamsoliman-1/aamsdn.space"><sub>source&nbsp;↗</sub></a><br>
       <sub>This site — Next.js App Router, React, TypeScript, Tailwind. The public face of the same work.</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmedamsoliman-1/ledgerly">Ledgerly</a></b><br>
+      <b><a href="https://github.com/ahmedamsoliman-1/ledgerly">Ledgerly</a></b> &nbsp;·&nbsp; <a href="https://ledgerly-website-six.vercel.app"><sub>live&nbsp;↗</sub></a><br>
       <sub>Private credit-card statement vault: Firebase auth, private object storage, normalized transactions, rate limits per IP and per user.</sub>
     </td>
   </tr>
