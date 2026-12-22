@@ -16,7 +16,7 @@
   <tr>
     <td align="center" width="33%">
       <b style="font-size:26px">9+</b><br>
-      <sub><code>PRODUCTION YEARS</code></sub>
+      <sub><code>YEARS SHIPPING</code></sub>
     </td>
     <td align="center" width="33%">
       <b style="font-size:26px">3</b><br>
@@ -24,7 +24,7 @@
     </td>
     <td align="center" width="33%">
       <b style="font-size:26px">8</b><br>
-      <sub><code>LANGUAGES SHIPPED</code></sub>
+      <sub><code>LANGUAGES</code></sub>
     </td>
   </tr>
 </table>
@@ -142,7 +142,7 @@
 | **Orchestration** | Kubernetes, Helm, EKS, ECS, Argo CD |
 | **IaC** | Terraform, CloudFormation, Ansible |
 | **Delivery** | Jenkins, GitHub Actions, GitLab CI |
-| **Languages** | Python, TypeScript, JavaScript, Go, C/C++, Bash |
+| **Languages** | Python, TypeScript, JavaScript, Go, C/C++, Bash, Lua |
 | **Data** | PostgreSQL, MySQL, MongoDB, Cassandra, Redis, SQLite |
 | **Search & streams** | Elasticsearch, ELK, RabbitMQ, Kafka, SQS |
 | **Observability** | Prometheus, Grafana, OpenTelemetry, New Relic |
