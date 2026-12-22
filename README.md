@@ -20,7 +20,7 @@
     </td>
     <td align="center" width="33%">
       <b style="font-size:26px">3</b><br>
-      <sub><code>CLOUDS · AWS · AZURE · GCP</code></sub>
+      <sub><code>CLOUD PROVIDERS</code></sub>
     </td>
     <td align="center" width="33%">
       <b style="font-size:26px">8</b><br>
@@ -30,8 +30,7 @@
 </table>
 
 <br>
-
-<h3 align="center">WHAT I BUILD</h3>
+<h3 align="center"><code>&nbsp;WHAT I BUILD&nbsp;</code></h3>
 
 <table width="100%">
   <tr>
@@ -67,10 +66,9 @@
 </table>
 
 <br>
-
 > **Now** — building [Horizon](https://github.com/ahmedamsoliman-1/horizon), an OpenAI-compatible gateway with key issuing, per-key metering and a control plane for budgets and health. Invite-only by design: one owner, a handful of invited people, no public signup.
 
-<h3 align="center">SELECTED WORK</h3>
+<h3 align="center"><code>&nbsp;SELECTED WORK&nbsp;</code></h3>
 
 <table width="100%">
   <tr>
@@ -106,8 +104,7 @@
 </table>
 
 <br>
-
-<h3 align="center">EXPERIENCE</h3>
+<h3 align="center"><code>&nbsp;EXPERIENCE&nbsp;</code></h3>
 
 <table width="100%">
   <tr>
@@ -134,7 +131,6 @@
 </table>
 
 <br>
-
 <details>
 <summary><sub><code>&nbsp;FULL STACK &nbsp;·&nbsp; EVERYTHING ELSE</code></sub></summary>
 
@@ -156,8 +152,7 @@
 </details>
 
 <br>
-
-<h3 align="center">RECENT ACTIVITY</h3>
+<h3 align="center"><code>&nbsp;RECENT ACTIVITY&nbsp;</code></h3>
 
 <!-- RECENT:START -->
 - **[ledgerly](https://github.com/ahmedamsoliman-1/ledgerly)** — A modern personal finanace application `TypeScript` · 2026-12-22
