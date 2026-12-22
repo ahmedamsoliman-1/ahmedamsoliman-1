@@ -16,7 +16,7 @@
   <tr>
     <td align="center" width="33%">
       <b style="font-size:26px">9+</b><br>
-      <sub><code>YEARS IN PRODUCTION</code></sub>
+      <sub><code>PRODUCTION YEARS</code></sub>
     </td>
     <td align="center" width="33%">
       <b style="font-size:26px">3</b><br>
@@ -29,7 +29,6 @@
   </tr>
 </table>
 
-<br>
 <h3 align="center"><code>&nbsp;WHAT I BUILD&nbsp;</code></h3>
 
 <table width="100%">
@@ -66,6 +65,7 @@
 </table>
 
 <br>
+
 > **Now** — building [Horizon](https://github.com/ahmedamsoliman-1/horizon), an OpenAI-compatible gateway with key issuing, per-key metering and a control plane for budgets and health. Invite-only by design: one owner, a handful of invited people, no public signup.
 
 <h3 align="center"><code>&nbsp;SELECTED WORK&nbsp;</code></h3>
