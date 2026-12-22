@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ahmed Ali Mohamed Soliman — AI platform engineering, backend, distributed systems">
+  <title>Ahmed Ali Mohamed Soliman — AI platform engineering · backend · distributed systems</title>
+  <defs>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E7490"/>
+      <stop offset="0.5" stop-color="#6D28D9"/>
+      <stop offset="1" stop-color="#0E7490"/>
+    </linearGradient>
+
+    <linearGradient id="ruleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0891B2" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#0891B2" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+      <animate attributeName="x1" values="-0.6;0.4" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.4;1.4" dur="11s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="fadeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="0.75" stop-color="#ffffff" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <mask id="gridFade">
+      <rect width="1200" height="300" fill="url(#fadeGrad)"/>
+    </mask>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#0F172A" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#DDD6FE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#DDD6FE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="#F8FAFC"/>
+  <rect width="1200" height="300" fill="url(#grid)" mask="url(#gridFade)"/>
+  <ellipse cx="600" cy="310" rx="560" ry="150" fill="url(#glow)"/>
+
+  <g stroke="#0891B2" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M44 68V44h24"/>
+    <path d="M1156 68V44h-24"/>
+    <path d="M44 232v24h24"/>
+    <path d="M1156 232v24h-24"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#0E7490" fill-opacity="0.75" letter-spacing="2.4">
+    <text x="80" y="52">// PROFILE</text>
+    <text x="1120" y="52" text-anchor="end">SHARJAH · AE</text>
+  </g>
+
+  <circle cx="86" cy="255" r="3" fill="#0891B2">
+    <animate attributeName="fill-opacity" values="1;0.25;1" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="100" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#0E7490" fill-opacity="0.6" letter-spacing="2.4">AAMSDN.SPACE</text>
+
+  <text x="600" y="152" text-anchor="middle" textLength="1010" lengthAdjust="spacing"
+        font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="52" font-weight="700" letter-spacing="10" fill="url(#nameGrad)">AHMED ALI MOHAMED SOLIMAN</text>
+
+  <rect x="330" y="180" width="540" height="1.5" fill="url(#ruleGrad)"/>
+
+  <text x="600" y="214" text-anchor="middle" textLength="720" lengthAdjust="spacing"
+        font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="13" letter-spacing="3.2" fill="#475569">AI PLATFORM ENGINEERING · BACKEND · DISTRIBUTED SYSTEMS</text>
+</svg>

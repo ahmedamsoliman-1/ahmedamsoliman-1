@@ -1,50 +1,163 @@
-# Ahmed Ali Mohamed Soliman
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" alt="Ahmed Ali Mohamed Soliman — AI platform engineering, backend, distributed systems" width="100%">
+  </picture>
+</p>
 
-**AI platform engineering · backend · distributed systems**
+<p align="center">
+  <a href="https://aamsdn.space"><b>aamsdn.space</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ahmedalimsoliman/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://gitlab.com/ahmedamsoliman-1">GitLab</a> &nbsp;·&nbsp;
+  <a href="mailto:aamsdn@outlook.com">aamsdn@outlook.com</a>
+</p>
 
-I build the layer between applications and the models, services and infrastructure they depend on: gateways, control planes, observability, and the delivery pipelines that keep them running. Senior software engineer at Avrioc Technologies, based in Sharjah, UAE.
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <b style="font-size:26px">9+</b><br>
+      <sub><code>YEARS IN PRODUCTION</code></sub>
+    </td>
+    <td align="center" width="33%">
+      <b style="font-size:26px">3</b><br>
+      <sub><code>CLOUDS · AWS · AZURE · GCP</code></sub>
+    </td>
+    <td align="center" width="33%">
+      <b style="font-size:26px">8</b><br>
+      <sub><code>LANGUAGES SHIPPED</code></sub>
+    </td>
+  </tr>
+</table>
 
-## Currently
+<br>
 
-Building [Horizon](https://github.com/ahmedamsoliman-1/horizon) — a key-issuing, metering, routing gateway in front of models that already exist, with an OpenAI-compatible `/v1` endpoint, a console for keys and usage, and a control plane for health and budgets. It is invite-only by design: one owner, a handful of invited people, no public signup.
+<h3 align="center">WHAT I BUILD</h3>
 
-## Selected work
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>AI platform plumbing</b><br>
+      <sub>Routing, quotas and metering, key issuing, usage accounting — the layer in front of models that already exist.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>Model lifecycle</b><br>
+      <sub>Collection, annotation, training, evaluation and serving of domain-specific models, from data capture to release.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Observability &amp; reliability</b><br>
+      <sub>Traces, metrics and logs that answer "why is it slow" — with alerting defined as code, not clicks.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>Platform engineering</b><br>
+      <sub>Helm charts, GitOps delivery, CI pipelines and the shared libraries that keep twenty services consistent.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Distributed data</b><br>
+      <sub>Search, caching, messaging and storage chosen for the access pattern rather than the trend.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>Cross-platform clients</b><br>
+      <sub>One core, many surfaces: web, iOS, Android, desktop and editor extensions over a single TypeScript or Go core.</sub>
+    </td>
+  </tr>
+</table>
 
-| Project | What it is |
-|---|---|
-| **[Horizon](https://github.com/ahmedamsoliman-1/horizon)** | Key-issuing, metering, routing gateway in front of existing models. OpenAI-compatible `/v1`, usage console, playground, internal control plane for health, budgets and cron. |
-| **[LLM-Gateway-Proxy](https://github.com/ahmedamsoliman-1/LLM-Gateway-Proxy)** | Zero-buffering reverse proxy for streaming LLM traffic across a LAN. Native SSE forwarding, 100 MB payloads, full header passthrough. |
-| **[Mission Control](https://github.com/ahmedamsoliman-1/mission-control)** | Monitoring hub for everything I deploy — traces, errors, uptime and web vitals in one place, with no monitoring server inside any app. |
-| **[Prism](https://github.com/ahmedamsoliman-1/prism)** | Interactive exhibits that make hidden math visible: why a float won't add up, what the emoji in your message really is, why the padlock works. |
-| **[Ledgerly](https://github.com/ahmedamsoliman-1/ledgerly)** | Private credit-card statement vault. Firebase auth, statements in a private GCS bucket, normalized transactions in Upstash Redis, rate limits on both IP and user. |
-| **[aamsdn.space](https://github.com/ahmedamsoliman-1/aamsdn.space)** | This site. Next.js App Router, React, TypeScript, Tailwind. |
+<br>
 
-## Stack
+> **Now** — building [Horizon](https://github.com/ahmedamsoliman-1/horizon), an OpenAI-compatible gateway with key issuing, per-key metering and a control plane for budgets and health. Invite-only by design: one owner, a handful of invited people, no public signup.
+
+<h3 align="center">SELECTED WORK</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/horizon">Horizon</a></b><br>
+      <sub>Key-issuing, metering, routing gateway in front of existing models. `/v1` endpoint, usage console, playground, internal control plane.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/prism">Prism</a></b><br>
+      <sub>Interactive exhibits that make hidden math visible — why a float won't add up, what the emoji in your message really is.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/LLM-Gateway-Proxy">LLM-Gateway-Proxy</a></b><br>
+      <sub>Zero-buffering reverse proxy for streaming LLM traffic. Native SSE forwarding, 100 MB payloads, full header passthrough.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/mission-control">Mission Control</a></b><br>
+      <sub>Monitoring hub where every app ships its own telemetry out over HTTPS — traces, errors, uptime, vitals in one place.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://aamsdn.space">aamsdn.space</a></b><br>
+      <sub>This site — Next.js App Router, React, TypeScript, Tailwind. The public face of the same work.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/ledgerly">Ledgerly</a></b><br>
+      <sub>Private credit-card statement vault: Firebase auth, private object storage, normalized transactions, rate limits per IP and per user.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h3 align="center">EXPERIENCE</h3>
+
+<table width="100%">
+  <tr>
+    <td width="28%" valign="top"><sub><code>2023 — NOW</code></sub></td>
+    <td valign="top">
+      <b>Avrioc Technologies</b> · Senior Software Engineer<br>
+      <sub>AI platform and product engineering across backend, web and infrastructure. Services owned end to end — from shared libraries and Helm charts to the observability that says when they misbehave.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><sub><code>2019 — 2023</code></sub></td>
+    <td valign="top">
+      <b>HCL Technologies</b> · Senior Software Engineer<br>
+      <sub>Voice AI platform: Arabic speech recognition and language understanding for automotive and general-knowledge domains.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><sub><code>2017 — 2019</code></sub></td>
+    <td valign="top">
+      <b>Omdurman Ahlia University</b> · Computer Engineer<br>
+      <sub>Data-centre operations: virtualisation, monitoring, patching, disaster recovery and network security.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<details>
+<summary><sub><code>&nbsp;FULL STACK &nbsp;·&nbsp; EVERYTHING ELSE</code></sub></summary>
+
+<br>
 
 | | |
 |---|---|
-| **Cloud & platform** | AWS, Azure, GCP · Docker, Kubernetes, Helm, EKS, ECS · Terraform, CloudFormation, Ansible |
+| **Cloud** | AWS, Azure, GCP, self-hosted |
+| **Orchestration** | Kubernetes, Helm, EKS, ECS, Argo CD |
+| **IaC** | Terraform, CloudFormation, Ansible |
+| **Delivery** | Jenkins, GitHub Actions, GitLab CI |
 | **Languages** | Python, TypeScript, JavaScript, Go, C/C++, Bash |
-| **Backend & data** | Node.js, Express, REST, microservices · PostgreSQL, MySQL, MongoDB, Cassandra, Redis · Elasticsearch, ELK · RabbitMQ, Kafka, SQS |
-| **Frontend** | React, Next.js, TypeScript |
-| **Delivery & observability** | Jenkins, GitHub Actions, GitLab CI · Prometheus, Grafana, New Relic |
+| **Data** | PostgreSQL, MySQL, MongoDB, Cassandra, Redis, SQLite |
+| **Search & streams** | Elasticsearch, ELK, RabbitMQ, Kafka, SQS |
+| **Observability** | Prometheus, Grafana, OpenTelemetry, New Relic |
 | **AI** | OpenAI API, Hugging Face, PyTorch, TensorFlow |
+| **Security** | OAuth, JWT, TLS, SSO, IAM, Vault |
 
-## Experience
+</details>
 
-**Avrioc Technologies** — Senior Software Engineer · *Jun 2023 – present*
-Product and platform work across chess, AI and internal engineering services. Backend, frontend and infrastructure; AWS and Kubernetes deployments, release automation, observability, and the distributed data layer behind it (Elasticsearch, Cassandra, Redis, RabbitMQ).
+<br>
 
-**HCL Technologies** — Senior Software Engineer · *Sep 2019 – May 2023*
-Houndify voice AI platform. Extended Arabic speech recognition, language understanding and domain-specific conversational capabilities; built backend modules and knowledge domains for automotive and general-knowledge use cases.
-
-**Omdurman Ahlia University** — Computer Engineer · *Mar 2017 – May 2019*
-Data centre operations: virtualized server environments, monitoring, patching, disaster recovery planning, network security and incident response.
-
-**Education** — B.Sc. Computer Engineering, Omdurman Ahlia University (2014)
-**Certifications** — AWS Certified Solutions Architect (2023) · AWS Certified Cloud Practitioner (2022) · Udacity C++ Nanodegree (2020)
-
-## Recent activity
+<h3 align="center">RECENT ACTIVITY</h3>
 
 <!-- RECENT:START -->
 - **[ledgerly](https://github.com/ahmedamsoliman-1/ledgerly)** — A modern personal finanace application `TypeScript` · 2026-12-22
@@ -55,6 +168,8 @@ Data centre operations: virtualized server environments, monitoring, patching, d
 - **[numeria](https://github.com/ahmedamsoliman-1/numeria)** — Numeria is a modern web application that turns raw numbers into understandable human-scale information. `TypeScript` · 2026-12-22
 <!-- RECENT:END -->
 
----
+<br>
 
-[aamsdn.space](https://aamsdn.space) · [LinkedIn](https://www.linkedin.com/in/ahmedalimsoliman/) · [GitLab](https://gitlab.com/ahmedamsoliman-1) · [aamsdn@outlook.com](mailto:aamsdn@outlook.com)
+<p align="center">
+  <sub>B.Sc. Computer Engineering · AWS Certified Solutions Architect · AWS Certified Cloud Practitioner · Udacity C++ Nanodegree</sub>
+</p>
