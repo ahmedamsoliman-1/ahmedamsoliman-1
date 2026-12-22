@@ -29,7 +29,7 @@
   </tr>
 </table>
 
-<h3 align="center"><code>&nbsp;WHAT I BUILD&nbsp;</code></h3>
+<h3 align="center"><code>&nbsp;01 · WHAT I BUILD&nbsp;</code></h3>
 
 <table width="100%">
   <tr>
@@ -66,9 +66,11 @@
 
 <br>
 
-> **Now** — building [Horizon](https://github.com/ahmedamsoliman-1/horizon), an OpenAI-compatible gateway with key issuing, per-key metering and a control plane for budgets and health. Invite-only by design: one owner, a handful of invited people, no public signup.
+> <sub><code>NOW</code></sub>
+>
+> Building [Horizon](https://github.com/ahmedamsoliman-1/horizon), an OpenAI-compatible gateway with key issuing, per-key metering and a control plane for budgets and health. Invite-only by design: one owner, a handful of invited people, no public signup.
 
-<h3 align="center"><code>&nbsp;SELECTED WORK&nbsp;</code></h3>
+<h3 align="center"><code>&nbsp;02 · SELECTED WORK&nbsp;</code></h3>
 
 <table width="100%">
   <tr>
@@ -103,8 +105,7 @@
   </tr>
 </table>
 
-<br>
-<h3 align="center"><code>&nbsp;EXPERIENCE&nbsp;</code></h3>
+<h3 align="center"><code>&nbsp;03 · EXPERIENCE&nbsp;</code></h3>
 
 <table width="100%">
   <tr>
@@ -132,7 +133,7 @@
 
 <br>
 <details>
-<summary><sub><code>&nbsp;FULL STACK &nbsp;·&nbsp; EVERYTHING ELSE</code></sub></summary>
+<summary><code>&nbsp;+ FULL STACK &nbsp;·&nbsp; EVERYTHING ELSE&nbsp;</code></summary>
 
 <br>
 
@@ -152,7 +153,7 @@
 </details>
 
 <br>
-<h3 align="center"><code>&nbsp;RECENT ACTIVITY&nbsp;</code></h3>
+<h3 align="center"><code>&nbsp;04 · RECENT ACTIVITY&nbsp;</code></h3>
 
 <!-- RECENT:START -->
 - **[ledgerly](https://github.com/ahmedamsoliman-1/ledgerly)** — A modern personal finanace application `TypeScript` · 2026-12-22
