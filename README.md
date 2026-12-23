@@ -109,21 +109,24 @@
 
 <table width="100%">
   <tr>
-    <td width="28%" valign="top"><sub><code>2023 — NOW</code></sub></td>
+    <td width="52" valign="middle"><img src="assets/logo-avrioc.svg" width="44" height="44" alt="Avrioc Technologies"></td>
+    <td width="112" valign="middle"><sub><code>2023 — NOW</code></sub></td>
     <td valign="top">
       <b>Avrioc Technologies</b> · Senior Software Engineer<br>
       <sub>AI platform and product engineering across backend, web and infrastructure. Services owned end to end — from shared libraries and Helm charts to the observability that says when they misbehave.</sub>
     </td>
   </tr>
   <tr>
-    <td width="28%" valign="top"><sub><code>2019 — 2023</code></sub></td>
+    <td width="52" valign="middle"><img src="assets/logo-hcl.svg" width="44" height="44" alt="HCL Technologies"></td>
+    <td width="112" valign="middle"><sub><code>2019 — 2023</code></sub></td>
     <td valign="top">
       <b>HCL Technologies</b> · Senior Software Engineer<br>
       <sub>Voice AI platform: Arabic speech recognition and language understanding for automotive and general-knowledge domains.</sub>
     </td>
   </tr>
   <tr>
-    <td width="28%" valign="top"><sub><code>2017 — 2019</code></sub></td>
+    <td width="52" valign="middle"><img src="assets/logo-oau.svg" width="44" height="44" alt="Omdurman Ahlia University"></td>
+    <td width="112" valign="middle"><sub><code>2017 — 2019</code></sub></td>
     <td valign="top">
       <b>Omdurman Ahlia University</b> · Computer Engineer<br>
       <sub>Data-centre operations: virtualisation, monitoring, patching, disaster recovery and network security.</sub>
