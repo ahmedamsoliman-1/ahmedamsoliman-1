@@ -68,39 +68,57 @@
 
 > <sub><code>NOW</code></sub>
 >
-> Building [Horizon](https://github.com/ahmedamsoliman-1/horizon), an OpenAI-compatible gateway with key issuing, per-key metering and a control plane for budgets and health. Invite-only by design: one owner, a handful of invited people, no public signup.
+> Shipping [Raff](https://raff.aamsdn.space) — one shelf for everything I build that never reaches a store: Android APKs, macOS and Windows builds, VS Code extensions and CLI tools, with versions, channels and an API that CI pushes to.
 
 <h3 align="center"><code>&nbsp;02 · SELECTED WORK&nbsp;</code></h3>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmedamsoliman-1/horizon">Horizon</a></b> &nbsp;·&nbsp; <a href="https://horizon.aamsdn.space"><sub>live&nbsp;↗</sub></a><br>
-      <sub>Key-issuing, metering, routing gateway in front of existing models. `/v1` endpoint, usage console, playground, internal control plane.</sub>
+      <b><a href="https://github.com/ahmedamsoliman-1/raff">Raff</a></b> &nbsp;·&nbsp; <a href="https://raff.aamsdn.space"><sub>live&nbsp;↗</sub></a><br>
+      <sub>One shelf for everything that never reaches a store: APKs, macOS and Windows builds, VS Code extensions and CLI tools — with versions, channels, changelogs and an API for CI to push to.</sub><br>
+      <sub><code>WEB · ANDROID · MACOS · VS CODE</code></sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmedamsoliman-1/prism">Prism</a></b> &nbsp;·&nbsp; <a href="https://prism.aamsdn.space"><sub>live&nbsp;↗</sub></a><br>
-      <sub>Interactive exhibits that make hidden math visible — why a float won't add up, what the emoji in your message really is.</sub>
+      <b><a href="https://github.com/ahmedamsoliman-1/raqib">Raqib</a></b> &nbsp;·&nbsp; <a href="https://admin.aamsdn.space"><sub>live&nbsp;↗</sub></a><br>
+      <sub>Identity and administration platform behind every product on the domain: login, SSO, sessions, an access queue, audit trail and a <code>/v1</code> API.</sub><br>
+      <sub><code>WEB · SSO · AUDIT</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/mission-control">Mission Control</a></b> &nbsp;·&nbsp; <a href="https://mission.aamsdn.space"><sub>live&nbsp;↗</sub></a><br>
+      <sub>Monitoring hub where each app ships its own telemetry out over HTTPS — traces, errors, uptime and web vitals in one place, with no monitoring server inside any app.</sub><br>
+      <sub><code>WEB · TELEMETRY</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/pipelight">Pipelight</a></b> &nbsp;·&nbsp; <a href="https://pipelight-gold.vercel.app"><sub>live&nbsp;↗</sub></a><br>
+      <sub>Browse and operate Jenkins without keeping the Jenkins UI open. A CLI with a three-pane TUI, a VS Code extension, and a shared typed Jenkins client between them.</sub><br>
+      <sub><code>CLI · TUI · VS CODE</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/find-ticket">FindTicket</a></b> &nbsp;·&nbsp; <a href="https://find-ticket-opal.vercel.app"><sub>live&nbsp;↗</sub></a><br>
+      <sub>A Jira workspace inside VS Code: search issues, read a ticket, walk its epic, copy a link, grab an attachment — rate-limit aware and cached so repeat searches are instant.</sub><br>
+      <sub><code>VS CODE · JIRA API</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmedamsoliman-1/keep">Keep</a></b> &nbsp;·&nbsp; <a href="https://keep.aamsdn.space"><sub>live&nbsp;↗</sub></a><br>
+      <sub>API-first vault for encrypted environment secrets, passwords, authenticator codes, API keys and synced clipboard text across the devices and tools where you work.</sub><br>
+      <sub><code>WEB · DESKTOP · API</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/ahmedamsoliman-1/LLM-Gateway-Proxy">LLM-Gateway-Proxy</a></b><br>
-      <sub>Zero-buffering reverse proxy for streaming LLM traffic. Native SSE forwarding, 100 MB payloads, full header passthrough.</sub>
+      <sub>Zero-buffering reverse proxy for streaming LLM traffic across a LAN. Native SSE forwarding, 100 MB payloads, complete header passthrough.</sub><br>
+      <sub><code>NGINX · SSE</code></sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmedamsoliman-1/mission-control">Mission Control</a></b> &nbsp;·&nbsp; <a href="https://mission.aamsdn.space"><sub>live&nbsp;↗</sub></a><br>
-      <sub>Monitoring hub where every app ships its own telemetry out over HTTPS — traces, errors, uptime, vitals in one place.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://aamsdn.space">aamsdn.space</a></b> &nbsp;·&nbsp; <a href="https://github.com/ahmedamsoliman-1/aamsdn.space"><sub>source&nbsp;↗</sub></a><br>
-      <sub>This site — Next.js App Router, React, TypeScript, Tailwind. The public face of the same work.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmedamsoliman-1/ledgerly">Ledgerly</a></b> &nbsp;·&nbsp; <a href="https://ledgerly.aamsdn.space"><sub>live&nbsp;↗</sub></a><br>
-      <sub>Private credit-card statement vault: Firebase auth, private object storage, normalized transactions, rate limits per IP and per user.</sub>
+      <b><a href="https://github.com/ahmedamsoliman-1/prism">Prism</a></b> &nbsp;·&nbsp; <a href="https://prism-five-mu.vercel.app"><sub>live&nbsp;↗</sub></a><br>
+      <sub>Interactive exhibits that make hidden math visible — why a float won't add up, what the emoji in your message really is, why the padlock works.</sub><br>
+      <sub><code>WEB · CRAFT</code></sub>
     </td>
   </tr>
 </table>
